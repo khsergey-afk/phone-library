@@ -51,11 +51,11 @@ Sparkline — график выступления во времени: лини�
 
 Три обязательных компонента (гл. 4, с. 78):
 
-| Компонент | Требование | Пример из книги |
-|---|---|---|
-| Уникальная точка зрения | не тема, а позиция автора | «the fate of the oceans» — тема; «Worldwide pollution is killing the ocean and us» — big idea |
-| Что на кону | почему слушателю не всё равно | «Without better legislation, the destruction of the wetlands will cost the Florida economy $70 billion by 2025» |
-| Полное предложение | существительное + глагол; лучше с «you» | «This software will make your team more productive…» |
+| Компонент               | Требование                              | Пример из книги                                                                                                 |
+| ----------------------- | --------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| Уникальная точка зрения | не тема, а позиция автора               | «the fate of the oceans» — тема; «Worldwide pollution is killing the ocean and us» — big idea                   |
+| Что на кону             | почему слушателю не всё равно           | «Without better legislation, the destruction of the wetlands will cost the Florida economy $70 billion by 2025» |
+| Полное предложение      | существительное + глагол; лучше с «you» | «This software will make your team more productive…»                                                            |
 
 Плюс эмоциональный рычаг: боль/удовольствие при отказе/принятии идеи (с. 78–79).
 
